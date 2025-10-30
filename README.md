@@ -125,11 +125,25 @@ vibe-commerce/
 - `GET /api/user` - Get user profile
 
 
-### 📝 Assignment Requirements Met
-✅ Backend APIs - Complete REST API implementation
-✅ Frontend React - Responsive, component-based UI
-✅ MongoDB Integration - User and cart persistence
-✅ Fake Store API - Real product data integration
-✅ Error Handling - Comprehensive error management
-✅ Professional Design - Recruiter-friendly interface
-✅ Super Responsive - Perfect on all devices
+## 📝 Assignment Requirements Met
+
+✅ **Backend APIs** - Complete REST API implementation with Express.js  
+✅ **Frontend React** - Responsive, component-based UI with modern hooks  
+✅ **MongoDB Integration** - User and cart persistence with session management  
+✅ **Fake Store API** - Real product data integration with error handling  
+✅ **Error Handling** - Comprehensive error management and user feedback  
+✅ **Professional Design** - Recruiter-friendly interface with modern UI/UX  
+✅ **Super Responsive** - Perfect performance on all devices and screen sizes  
+
+## 📞 Contact
+
+**Developer:** [Vansh Soni]  
+**Email:** [vanshsoni13062005@gmail.com]  
+**LinkedIn:** [https://www.linkedin.com/in/vansh-soni-619736286]  
+**GitHub:** [https://github.com/1508vansh]  
+
+**Project Repository:** [https://github.com/1508vansh/Vibe-Commerce-Nexora-.git]  
+
+---
+
+*Built with ❤️ for the Vibe Commerce Internship Assessment for Nexora*
